@@ -19,6 +19,8 @@ How much grazing does an Indo-Pacific coral reef need to stay coral-dominated as
 
 Open `coral-simulation.nb` in Mathematica and choose Evaluation > Evaluate Notebook. It takes about 5 minutes, mostly because of the long heatwave runs. Keep the `data` folder next to the notebook, as section 5.4 reads from it.
 
+Tested with Mathematica 15.0.1
+
 ## Data
 
 - `data/gbr_central.txt`: NOAA Coral Reef Watch, Central GBR regional virtual station, daily sea temperature and heat stress (DHW) since 1985. From https://coralreefwatch.noaa.gov/product/vs/data/gbr_central.txt
